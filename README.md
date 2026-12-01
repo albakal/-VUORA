@@ -1,11 +1,29 @@
-<div align="center">
+# متجر Play | Play Store Web
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+تطبيق متجر تطبيقات وألعاب متكامل بتصميم وهوية **Google Play** الرسمية، يتيح لأي شخص تجربة، تحميل، ورفع التطبيقات والألعاب مع استخراج تلقائي للأيقونات والصور وربط حساب Google (Gmail).
 
-  <h1>Built with AI Studio</h2>
+## 🌟 الميزات الرئيسية:
+- **هوية متجر Play**: شعار Google Play الرسمي مع وضع ليلي ونهاري وخطوط عربية حديثة (Cairo).
+- **رفع التطبيقات والألعاب**: رفع ملفات الـ APK مع فحص الحزمة واستخراج الأيقونة والصور تلقائياً مثل Google Play Console.
+- **تسجيل الدخول بحساب Google**: دعم تسجيل الدخول بحساب Gmail (`modm55085@gmail.com`) للتحقق من هوية المطورين.
+- **تشغيل الألعاب فوري في المتصفح**: تجربة ألعاب الأركيد والرالي وتطبيقات الأذكار ومحرر الأكواد دون تثبيت.
+- **تنزيل حقيقي وتثبيت**: زر تنزيل حقيقي مع شريط تقدم ومحاكاة تثبيت واقعية.
+- **تقييمات ومراجعات**: نظام تقييم بالنجوم وإضافة تعليقات المراجعين مع تحديث فوري للمعدل.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## 🚀 التشغيل المباشر عبر الإنترنت (Live Demo):
+- رابط المنصة المباشر:  
+  [https://ais-pre-dvf7mie3he34by4dgidxe2-193609228780.europe-west2.run.app](https://ais-pre-dvf7mie3he34by4dgidxe2-193609228780.europe-west2.run.app)
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 🌐 تفعيل استضافة GitHub Pages مجاناً:
+1. اذهب إلى إعدادات المستودع **Settings** في GitHub.
+2. اختر **Pages** من القائمة الجانبية.
+3. في قسم **Build and deployment**:
+   - يمكنك اختيار **Deploy from a branch** واختيار فرع `main` ومجلد `/docs`.
+   - أو اختيار **GitHub Actions** ليتم النشر التلقائي عبر ملف الـ Workflow المرفق.
 
-</div>
+## 💻 التشغيل محلياً:
+```bash
+npm install
+npm run dev
+```
+افتح المتصفح على: `http://localhost:3000`
